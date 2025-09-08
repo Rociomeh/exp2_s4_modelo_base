@@ -1,0 +1,114 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="5DA8E2A2-C5B6-511D-A35D-F4687CFF155E" name="TITULO">
+<sourceDDLFile>modelo_mintrabajo_ddl.sql</sourceDDLFile>
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:28:47 UTC</createdTime>
+<commentInRDBMS><![CDATA[Titulos profesionales (1..2 por postulante; ver trigger compuesto).]]></commentInRDBMS>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+<importedID>D150FF66-ED71-FB5E-68B9-40BFF570890B</importedID>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="titulo_id" id="46D19C30-45C7-0C24-A99F-B13232F6C25F">
+<sourceDDLFile>modelo_mintrabajo_ddl.sql</sourceDDLFile>
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:28:47 UTC</createdTime>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+<importedID>842F3B2D-3687-05E8-7291-DFE67BCFCAF5</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>1D9C3136-6637-A76A-3A15-87370B7B4456</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="folio" id="4F930C08-3061-A41D-088D-6569E776B38E">
+<sourceDDLFile>modelo_mintrabajo_ddl.sql</sourceDDLFile>
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:28:47 UTC</createdTime>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+<importedID>7CC34256-F11E-C43E-4B42-F095EE79BD47</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>FD911100-C00D-0EAA-4D7C-BDB3A0D79EC1</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="BC314FF4-D346-AC08-B65F-C4041A434BF7" referredColumn="696EC977-36E1-3187-7A22-4E214293ED8C"/>
+</associations>
+</Column>
+<Column name="nombre_titulo" id="BAF003E8-3B79-05D7-4A52-E0F1E79FF794">
+<sourceDDLFile>modelo_mintrabajo_ddl.sql</sourceDDLFile>
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:28:47 UTC</createdTime>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+<importedID>B48D3A06-C038-938A-B3D4-93A080314DA9</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>4A9ED896-A770-35C4-270A-4DB71E8ED57E</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="institucion" id="58B4A770-EF1B-70CC-9C43-587A39E6387D">
+<sourceDDLFile>modelo_mintrabajo_ddl.sql</sourceDDLFile>
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:28:47 UTC</createdTime>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+<importedID>03957343-0A87-2CB6-9F9F-856C96F6D67C</importedID>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>4A9ED896-A770-35C4-270A-4DB71E8ED57E</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fecha_obtencion" id="34A7E697-5D68-5F4B-3C00-399A9E683DC3">
+<sourceDDLFile>modelo_mintrabajo_ddl.sql</sourceDDLFile>
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:28:47 UTC</createdTime>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+<importedID>0E1C1E59-F306-8810-EDC3-3466E4B08993</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<domain>6F3813C1-82A6-18D4-6B39-0435BAD4202E</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="17FCA8A1-87F1-20D4-5F9B-3CAE12D300A2" name="pk_titulo">
+<sourceDDLFile>modelo_mintrabajo_ddl.sql</sourceDDLFile>
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:28:47 UTC</createdTime>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+<importedID>17DE9D47-CB74-4D85-F747-159E8C2891C0</importedID>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="46D19C30-45C7-0C24-A99F-B13232F6C25F"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="3AE5BE6F-1AE1-0745-77EA-FDC6A726FDDF" name="ix_titulo_folio">
+<sourceDDLFile>modelo_mintrabajo_ddl.sql</sourceDDLFile>
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:28:47 UTC</createdTime>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+<importedID>B37427B8-269D-28DD-1271-27A9D2002C76</importedID>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="4F930C08-3061-A41D-088D-6569E776B38E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="3C88150D-83F5-9B55-12E2-366A82C1D00D" name="fk_titulo_postulante">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:28:47 UTC</createdTime>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="4F930C08-3061-A41D-088D-6569E776B38E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

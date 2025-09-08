@@ -1,0 +1,221 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="B292CEA7-6B20-CEA4-8050-72827C99A157" name="POSTULACION">
+<sourceDDLFile>modelo_mintrabajo_ddl.sql</sourceDDLFile>
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:28:47 UTC</createdTime>
+<commentInRDBMS><![CDATA[Una postulacion por postulante. Reglas condicionales segun pais de la empresa (ver trigger).]]></commentInRDBMS>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+<importedID>36538720-1094-574F-C141-9F09C1EA0173</importedID>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="postulacion_id" id="45260E19-F205-3F8D-0AF3-3483F8729801">
+<sourceDDLFile>modelo_mintrabajo_ddl.sql</sourceDDLFile>
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:28:47 UTC</createdTime>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+<importedID>9E04714A-C8B7-BC0B-A09D-15E0AE08DA0B</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>1D9C3136-6637-A76A-3A15-87370B7B4456</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="folio" id="269183A3-0DC9-6166-322C-1622FBD86A8A">
+<sourceDDLFile>modelo_mintrabajo_ddl.sql</sourceDDLFile>
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:28:47 UTC</createdTime>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+<importedID>0D565914-F57B-52A4-7191-B237C150CD8C</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>FD911100-C00D-0EAA-4D7C-BDB3A0D79EC1</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="34692D09-427C-6586-743C-0AE6AC3935E2" referredColumn="696EC977-36E1-3187-7A22-4E214293ED8C"/>
+</associations>
+</Column>
+<Column name="empresa_id" id="5D2B94BC-4FE3-EE11-92B9-3E091695AC01">
+<sourceDDLFile>modelo_mintrabajo_ddl.sql</sourceDDLFile>
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:28:47 UTC</createdTime>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+<importedID>D1EF8DCB-D7EF-4DB6-F04F-28B0FE71A7AA</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>63616396-B11A-1E28-6EE3-836FEF67C9CF</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="046C27D2-60D8-46D5-B934-6A23320555A0" referredColumn="65A75F8C-EC7F-DDD8-DC6C-19B06D44B111"/>
+</associations>
+</Column>
+<Column name="fecha_postulacion" id="8CD8E54F-4886-8BE3-06EE-770C7E7A38F4">
+<sourceDDLFile>modelo_mintrabajo_ddl.sql</sourceDDLFile>
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:28:47 UTC</createdTime>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+<importedID>1D96993D-EDF2-48E1-EEF2-82B11EA55910</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<domain>6F3813C1-82A6-18D4-6B39-0435BAD4202E</domain>
+<defaultValue>SYSDATE</defaultValue>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="pretension_renta_clp" id="A689F79C-6EFF-037A-7BAD-D28FA584E2FB">
+<sourceDDLFile>modelo_mintrabajo_ddl.sql</sourceDDLFile>
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:28:47 UTC</createdTime>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+<importedID>9E7F32C9-95EE-9CF4-7922-72CC1E37269A</importedID>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>63616396-B11A-1E28-6EE3-836FEF67C9CF</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="idioma" id="7C10A4CC-FE66-AD8E-1E41-D58D216CC3E9">
+<sourceDDLFile>modelo_mintrabajo_ddl.sql</sourceDDLFile>
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:28:47 UTC</createdTime>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+<importedID>630D7FCA-261C-21A7-0061-E04BCEEA5DE3</importedID>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>726D0E1D-F32C-B248-2DE3-858B0E6C3272</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nivel_idioma" id="C072F9DE-BA04-8809-3566-55D394531F37">
+<sourceDDLFile>modelo_mintrabajo_ddl.sql</sourceDDLFile>
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:28:47 UTC</createdTime>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+<importedID>327583C5-A87B-EE50-435F-DC49A26491CA</importedID>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>E136478E-0951-4F6C-BC9E-C7295FE4BD1E</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="visa_id" id="570336CA-FF8A-4502-8BD6-E51165549FED">
+<sourceDDLFile>modelo_mintrabajo_ddl.sql</sourceDDLFile>
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:28:47 UTC</createdTime>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+<importedID>87D05445-96A7-016A-78A6-D56A406F6D4A</importedID>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>E6DDE95D-B768-A880-0088-DC3E8C8014D2</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fecha_visa" id="14E6D3D7-A776-55DD-2C88-0144E4C91B72">
+<sourceDDLFile>modelo_mintrabajo_ddl.sql</sourceDDLFile>
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:28:47 UTC</createdTime>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+<importedID>91BC8D73-81EA-B8CA-AE23-2D8AF6A59B19</importedID>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<domain>6F3813C1-82A6-18D4-6B39-0435BAD4202E</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="3692E08D-DD50-2B95-3F51-1958544D7468" name="pk_postulacion">
+<sourceDDLFile>modelo_mintrabajo_ddl.sql</sourceDDLFile>
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:28:47 UTC</createdTime>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+<importedID>B6484FDF-2D90-C79F-E1A3-ECCDE34C8F8A</importedID>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="45260E19-F205-3F8D-0AF3-3483F8729801"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="B6BBF2DE-BA91-5A62-B018-5A0D937CA874" name="uk_postulacion_folio">
+<sourceDDLFile>modelo_mintrabajo_ddl.sql</sourceDDLFile>
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:28:47 UTC</createdTime>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+<importedID>E58A3CC5-0956-DACF-B9DC-A5B8FE6B330E</importedID>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="269183A3-0DC9-6166-322C-1622FBD86A8A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="A8182031-A98E-EDEC-69AF-48E132DF138D" name="ix_postulacion_folio">
+<sourceDDLFile>modelo_mintrabajo_ddl.sql</sourceDDLFile>
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:28:47 UTC</createdTime>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+<importedID>41A1D3A6-D194-8438-284C-709FEBF6A493</importedID>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="269183A3-0DC9-6166-322C-1622FBD86A8A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="84DB4831-DCDD-C8CC-D169-5020A0780BC7" name="ix_postulacion_empresa">
+<sourceDDLFile>modelo_mintrabajo_ddl.sql</sourceDDLFile>
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:28:47 UTC</createdTime>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+<importedID>FAACEF61-8B10-4D71-A28C-61E990D14772</importedID>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="5D2B94BC-4FE3-EE11-92B9-3E091695AC01"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="5EEB1F30-FB25-FADE-7353-546B0F1C93A8" name="fk_postulacion_empresa">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:28:47 UTC</createdTime>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="5D2B94BC-4FE3-EE11-92B9-3E091695AC01"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="0C364EA1-5141-EFA3-C14D-84A66DB1BFD2" name="fk_postulacion_postulante">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:28:47 UTC</createdTime>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="269183A3-0DC9-6166-322C-1622FBD86A8A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.constraint.TableLevelConstraint">
+<tableCheckConstraint name="ck_postulacion_nivel" directorySegmentName="seg_0" id="C844238D-BE31-FC36-4EE9-F0EB532F6F1D">
+<sourceDDLFile>modelo_mintrabajo_ddl.sql</sourceDDLFile>
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:28:47 UTC</createdTime>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+<importedID>ADD2FACC-4F9A-E3DF-851D-E1C1FF6D371B</importedID>
+<rule><![CDATA[nivel_idioma IS NULL OR UPPER(nivel_idioma) IN ('BASICO','INTERMEDIO','AVANZADO','C1','C2')]]></rule>
+</tableCheckConstraint>
+<tableCheckConstraint name="ck_postulacion_visa_fmt" directorySegmentName="seg_0" id="15C3308E-07A4-2655-613F-076E02A303B9">
+<sourceDDLFile>modelo_mintrabajo_ddl.sql</sourceDDLFile>
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:28:47 UTC</createdTime>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+<importedID>E89C7B35-B9FB-569F-D9DB-BB55B1E571AE</importedID>
+<rule><![CDATA[visa_id IS NULL OR REGEXP_LIKE(visa_id, '^[A-Z]{3}[0-9]{10}$')]]></rule>
+</tableCheckConstraint>
+</tableCheckConstraints>
+</Table>

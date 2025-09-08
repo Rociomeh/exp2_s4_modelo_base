@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="fk_postulante_ciudad" directorySegmentName="seg_0" id="C6ECFFD2-9B27-06DC-B086-D6E26DFDE368">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:33:21 UTC</createdTime>
+<generatorID>A2360D4F-19BF-3C59-D6BE-35BC513CDD19</generatorID>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+<engineerTo>
+<item key="5D7C94BA-0EC0-2916-D5B9-AFB7F4EDA90F" value="true"/>
+</engineerTo>
+<sourcePk>40AE031E-E9DC-EB0E-470E-6C8AFD71E1D1</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>1AFFBF00-8147-8D13-E68D-B1701C336AFE</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>964599A5-93D2-077C-A361-BE3EA92DC08F</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

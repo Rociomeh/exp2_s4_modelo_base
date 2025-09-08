@@ -1,0 +1,98 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="7D6C1967-E33D-A3F2-EFF1-590CE8A0B010" name="PAIS">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:33:21 UTC</createdTime>
+<generatorID>487C127F-3ED1-40CD-5D88-552BBA415036</generatorID>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+<engineerTo>
+<item key="5D7C94BA-0EC0-2916-D5B9-AFB7F4EDA90F" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="pais id" id="87EB135C-6E4F-BD8C-1D80-305F349FF8D1">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:33:21 UTC</createdTime>
+<generatorID>C7A3E461-B8CE-B759-A499-A503A325BBEF</generatorID>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+<engineerTo>
+<item key="5D7C94BA-0EC0-2916-D5B9-AFB7F4EDA90F" value="true"/>
+</engineerTo>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>72FF0C2E-2185-D090-3760-8F50C7C5D6B3</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nombre" id="ACCB233D-F644-B5CF-2408-8BBAB3D3BEC3">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:33:21 UTC</createdTime>
+<generatorID>E8FB81B2-0889-2906-3677-90F3D93EE48F</generatorID>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+<engineerTo>
+<item key="5D7C94BA-0EC0-2916-D5B9-AFB7F4EDA90F" value="true"/>
+</engineerTo>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>2D7A9A7B-58CC-45FD-2B67-B8316929CC8F</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="codigo iso2" id="A4C956C6-FC8D-001C-4F3D-DFE238EAC749">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:33:21 UTC</createdTime>
+<generatorID>2A29465E-85ED-7242-2AB0-438767D68283</generatorID>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+<engineerTo>
+<item key="5D7C94BA-0EC0-2916-D5B9-AFB7F4EDA90F" value="true"/>
+</engineerTo>
+<use>0</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<domain>812F531A-0B56-B00D-E379-1A43D7697E3F</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="88B081AB-54CB-2CF2-310F-49AE7F7A1F76" name="pk pais">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:33:21 UTC</createdTime>
+<generatorID>23929B9C-337E-5725-6DBB-6B04D8B00FF9</generatorID>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+<engineerTo>
+<item key="5D7C94BA-0EC0-2916-D5B9-AFB7F4EDA90F" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>87EB135C-6E4F-BD8C-1D80-305F349FF8D1</attributeRef>
+</usedAttributes>
+</identifier>
+<identifier id="B8E47622-CC3E-860C-7E73-87ABED937704" name="uk pais nombre">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:33:21 UTC</createdTime>
+<generatorID>EA834A71-0913-A3DC-4A80-79253D29B922</generatorID>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+<engineerTo>
+<item key="5D7C94BA-0EC0-2916-D5B9-AFB7F4EDA90F" value="true"/>
+</engineerTo>
+<usedAttributes>
+<attributeRef>ACCB233D-F644-B5CF-2408-8BBAB3D3BEC3</attributeRef>
+</usedAttributes>
+</identifier>
+<identifier id="0C08EA57-A2EA-427F-45EA-43DD7592D344" name="uk pais iso2">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:33:21 UTC</createdTime>
+<generatorID>45261AFF-524F-5710-3905-D66AA0ADB7FE</generatorID>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+<engineerTo>
+<item key="5D7C94BA-0EC0-2916-D5B9-AFB7F4EDA90F" value="true"/>
+</engineerTo>
+<usedAttributes>
+<attributeRef>A4C956C6-FC8D-001C-4F3D-DFE238EAC749</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

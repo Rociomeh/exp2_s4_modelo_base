@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TriggerOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.TriggerOraclev10g" name="trg_postulante_residencia_chile" directorySegmentName="seg_0" id="5CEA0E49-0EFA-02A1-A2ED-84E7AD78A32D">
+<sourceDDLFile>modelo_mintrabajo_ddl.sql</sourceDDLFile>
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:25:57 UTC</createdTime>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+<actions>INSERT, UPDATE</actions>
+<body><![CDATA[DECLARE
+  v_iso CHAR(2);
+BEGIN
+  SELECT codigo_iso2 INTO v_iso FROM PAIS WHERE pais_id = :NEW.pais_residencia_id;
+  IF v_iso <> 'CL' THEN
+    RAISE_APPLICATION_ERROR(-20010, 'El postulante debe residir en Chile (codigo_iso2=CL).');
+  END IF;
+END;]]></body>
+<triggerTime>BEFORE</triggerTime>
+<columns>3BE157BD-0209-629F-348F-1716B5A246B4</columns>
+<table>7DF33EEF-1E97-E728-EBBE-00980C2EBE54</table>
+</TriggerOraclev10g>

@@ -1,0 +1,172 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev20c class="oracle.dbtools.crest.model.design.storage.oracle.v20c.TableProxyOraclev20c" name="POSTULANTE" directorySegmentName="seg_0" id="7DF33EEF-1E97-E728-EBBE-00980C2EBE54">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:28:47 UTC</createdTime>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="numero" id="0F57DE97-074C-0787-D515-0596A59757E0">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:28:47 UTC</createdTime>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="apellido_paterno" id="2F78C172-660A-9BE5-203A-477956724DDB">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:28:47 UTC</createdTime>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="ciudad_id" id="3ACFE572-9380-352F-B5E7-4CB03533D537">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:28:47 UTC</createdTime>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="pais_residencia_id" id="3BE157BD-0209-629F-348F-1716B5A246B4">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:28:47 UTC</createdTime>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="telefono" id="4B3413A0-83AA-D51E-1EF8-F83173056A9E">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:28:47 UTC</createdTime>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="folio" id="696EC977-36E1-3187-7A22-4E214293ED8C">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:28:47 UTC</createdTime>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="pais_nacionalidad_id" id="8035977B-2BE2-C024-CC3E-8C9F1DE871EA">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:28:47 UTC</createdTime>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="rut_num" id="8E40D2B6-D851-4F16-D1BA-DD14ECBA1D68">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:28:47 UTC</createdTime>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="sitio_web" id="B7B58416-7AD1-0E49-6D64-52D8556F7829">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:28:47 UTC</createdTime>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="calle" id="C1FE3CF2-83D1-D0B5-548E-8FE9AE0F3DEF">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:28:47 UTC</createdTime>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="rut_dv" id="CFB2FB54-BE50-01C2-C8F1-6CA2E185B705">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:28:47 UTC</createdTime>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="apellido_materno" id="EC25BFB4-1487-C1CC-7136-17289BFF9F4F">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:28:47 UTC</createdTime>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="grado_id" id="EE155803-BC28-9A7F-A89D-CC42CCCC7CB9">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:28:47 UTC</createdTime>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="email" id="FC44E5CE-BE77-8FF1-67F3-C9D4AD457CB6">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:28:47 UTC</createdTime>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="nombres" id="FF9D4DB4-9473-B726-A105-B28844AB989F">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:28:47 UTC</createdTime>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<indexProxies>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="ix_postulante_pais_res" id="0A444BAE-22A4-0C4E-9C73-319AA331F94E">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:28:47 UTC</createdTime>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+<logging></logging>
+</IndexProxy>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="ix_postulante_grado" id="7938D892-3CB0-CA86-99C3-DE29E6B08754">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:28:47 UTC</createdTime>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+<logging></logging>
+</IndexProxy>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="ix_postulante_pais_nac" id="82756CCB-3EB1-EE15-3DBD-0994FD748B76">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:28:47 UTC</createdTime>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+<logging></logging>
+</IndexProxy>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="ix_postulante_ciudad" id="EECAB2A2-BDF2-C9A3-F498-BFBB24B5B1CA">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:28:47 UTC</createdTime>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+<logging></logging>
+</IndexProxy>
+</indexProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="fk_postulante_pais_nac" id="8EA18087-B75C-ADDE-D2B5-418A6C308252">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:28:47 UTC</createdTime>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="fk_postulante_pais_res" id="D067C173-CEDA-85F5-8161-672867DCC61B">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:28:47 UTC</createdTime>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="fk_postulante_grado" id="D7A678FE-7643-B972-A0C4-2580188B83B3">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:28:47 UTC</createdTime>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="fk_postulante_ciudad" id="EDB6C074-FCAC-87F6-7764-DDE9D5D047F4">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:28:47 UTC</createdTime>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="pk_postulante" id="DD5862E4-F2F6-2B28-DB2E-70816F438281">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:28:47 UTC</createdTime>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.storage.oracle.TableCheckConstraintOracle">
+<TableCheckConstraint name="ck_postulante_rut_both" id="59CFFAF1-B93E-39CD-698B-D0E4E47544CF">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:28:47 UTC</createdTime>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+<nameChanged>true</nameChanged>
+</TableCheckConstraint>
+<TableCheckConstraint name="ck_postulante_rut_dv_fmt" id="86F3CC79-3271-6C71-187A-232EA85608D7">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:28:47 UTC</createdTime>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+<nameChanged>true</nameChanged>
+</TableCheckConstraint>
+</tableCheckConstraints>
+<uniqueKeys>
+<UniqueKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.UniqueOraclev10g" name="uk_postulante_sitioweb" id="471A6725-11DD-38CF-27F0-08D7FF5C55E3">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:28:47 UTC</createdTime>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</UniqueKey>
+<UniqueKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.UniqueOraclev10g" name="uk_postulante_email" id="A2AC5E05-B63C-36DF-BF1E-1672C3022208">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:28:47 UTC</createdTime>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</UniqueKey>
+</uniqueKeys>
+</TableProxyOraclev20c>

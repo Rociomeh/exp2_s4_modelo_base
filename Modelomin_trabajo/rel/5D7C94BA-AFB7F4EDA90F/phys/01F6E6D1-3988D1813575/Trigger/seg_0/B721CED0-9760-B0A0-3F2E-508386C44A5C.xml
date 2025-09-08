@@ -1,0 +1,56 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TriggerOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.TriggerOraclev10g" name="trg_titulo_max2" directorySegmentName="seg_0" id="B721CED0-9760-B0A0-3F2E-508386C44A5C">
+<sourceDDLFile>modelo_mintrabajo_ddl.sql</sourceDDLFile>
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:25:57 UTC</createdTime>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+<actions>INSERT, UPDATE</actions>
+<body><![CDATA[COMPOUND TRIGGER
+  TYPE t_folios IS TABLE OF VARCHAR2(20);
+  g_folios t_folios := t_folios();
+  PROCEDURE add_folio(p_folio VARCHAR2) IS
+  BEGIN
+    IF p_folio IS NOT NULL THEN
+      g_folios.EXTEND;
+      g_folios(g_folios.COUNT) := p_folio;
+    END IF;
+  END;
+  BEFORE STATEMENT IS
+  BEGIN
+    NULL;
+  END BEFORE STATEMENT;
+  BEFORE EACH ROW IS
+  BEGIN
+    add_folio(:NEW.folio);
+    IF UPDATING('folio') THEN
+      add_folio(:OLD.folio);
+    END IF;
+  END BEFORE EACH ROW;
+  AFTER STATEMENT IS
+  BEGIN
+    IF g_folios.COUNT > 0 THEN
+      -- eliminar duplicados por simplicidad
+      DECLARE
+        TYPE t_set IS TABLE OF VARCHAR2(20) INDEX BY VARCHAR2(20);
+        s t_set;
+      BEGIN
+        FOR i IN 1..g_folios.COUNT LOOP
+          s(g_folios(i)) := g_folios(i);
+        END LOOP;
+        FOR i IN (SELECT KEY fol FROM TABLE(s)) LOOP
+          DECLARE v_cnt NUMBER; BEGIN
+            SELECT COUNT(*) INTO v_cnt FROM TITULO WHERE folio = i.fol;
+            IF v_cnt > 2 THEN
+              RAISE_APPLICATION_ERROR(-20011, 'Cada postulante puede registrar a lo sumo 2 titulos.');
+            END IF;
+          END;
+        END LOOP;
+      END;
+    END IF;
+  END AFTER STATEMENT;
+END trg_titulo_max2;]]></body>
+<triggerTime>COMPOUND</triggerTime>
+<columns>4F930C08-3061-A41D-088D-6569E776B38E</columns>
+<scope>FOR EACH STATEMENT</scope>
+<table>5DA8E2A2-C5B6-511D-A35D-F4687CFF155E</table>
+</TriggerOraclev10g>

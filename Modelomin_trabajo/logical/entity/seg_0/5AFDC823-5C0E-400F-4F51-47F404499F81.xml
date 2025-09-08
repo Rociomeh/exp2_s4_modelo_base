@@ -1,0 +1,103 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="5AFDC823-5C0E-400F-4F51-47F404499F81" name="TITULO">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:33:21 UTC</createdTime>
+<commentInRDBMS><![CDATA[Titulos profesionales (1..2 por postulante; ver trigger compuesto).]]></commentInRDBMS>
+<generatorID>5DA8E2A2-C5B6-511D-A35D-F4687CFF155E</generatorID>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+<engineerTo>
+<item key="5D7C94BA-0EC0-2916-D5B9-AFB7F4EDA90F" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="titulo id" id="16592CED-ECA1-DDF2-6432-4916CAC07B74">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:33:21 UTC</createdTime>
+<generatorID>46D19C30-45C7-0C24-A99F-B13232F6C25F</generatorID>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+<engineerTo>
+<item key="5D7C94BA-0EC0-2916-D5B9-AFB7F4EDA90F" value="true"/>
+</engineerTo>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>1D9C3136-6637-A76A-3A15-87370B7B4456</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="folio" id="5B0712A7-CE79-1E12-BB90-2643091432FA">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:33:21 UTC</createdTime>
+<generatorID>826E164C-05D2-C95F-B508-F86FDFCF9F91</generatorID>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+<engineerTo>
+<item key="5D7C94BA-0EC0-2916-D5B9-AFB7F4EDA90F" value="true"/>
+</engineerTo>
+<referedAttribute>0438CEF6-4609-68FC-080E-A0D4EEED8D68</referedAttribute>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>FD911100-C00D-0EAA-4D7C-BDB3A0D79EC1</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nombre titulo" id="DC64C5F3-E1AE-0960-B78B-842E931A8536">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:33:21 UTC</createdTime>
+<generatorID>BAF003E8-3B79-05D7-4A52-E0F1E79FF794</generatorID>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+<engineerTo>
+<item key="5D7C94BA-0EC0-2916-D5B9-AFB7F4EDA90F" value="true"/>
+</engineerTo>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>4A9ED896-A770-35C4-270A-4DB71E8ED57E</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="institucion" id="F84392FE-3B0A-035C-169E-7CD524482603">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:33:21 UTC</createdTime>
+<generatorID>58B4A770-EF1B-70CC-9C43-587A39E6387D</generatorID>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+<engineerTo>
+<item key="5D7C94BA-0EC0-2916-D5B9-AFB7F4EDA90F" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>4A9ED896-A770-35C4-270A-4DB71E8ED57E</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fecha obtencion" id="C3E59551-9DF6-D8C1-7436-7D989C4A7437">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:33:21 UTC</createdTime>
+<generatorID>34A7E697-5D68-5F4B-3C00-399A9E683DC3</generatorID>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+<engineerTo>
+<item key="5D7C94BA-0EC0-2916-D5B9-AFB7F4EDA90F" value="true"/>
+</engineerTo>
+<use>0</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<domain>6F3813C1-82A6-18D4-6B39-0435BAD4202E</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="A6B35F79-4E13-E999-34F9-94A65E5570C0" name="pk titulo">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:33:21 UTC</createdTime>
+<generatorID>17FCA8A1-87F1-20D4-5F9B-3CAE12D300A2</generatorID>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+<engineerTo>
+<item key="5D7C94BA-0EC0-2916-D5B9-AFB7F4EDA90F" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>16592CED-ECA1-DDF2-6432-4916CAC07B74</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

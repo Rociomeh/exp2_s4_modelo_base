@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="CC98CDBE-0273-70F5-31BB-A619C0A73723" containerWithKeyObject="5D0CF58F-60DE-54CD-6410-A22B25D3B1F2" localFKIndex="F6A79F38-AA0C-F4BD-2836-75F1918CBDA9" name="fk_empresa_pais">
+<sourceDDLFile>modelo_mintrabajo_ddl.sql</sourceDDLFile>
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:28:47 UTC</createdTime>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+<importedID>992AD2CC-9649-A987-22E5-4E928ABCFA1E</importedID>
+<referredTableLongName>PAIS</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>487C127F-3ED1-40CD-5D88-552BBA415036</referredTableID>
+<keyObject>23929B9C-337E-5725-6DBB-6B04D8B00FF9</keyObject>
+<referredKeyID>23929B9C-337E-5725-6DBB-6B04D8B00FF9</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>pais_id</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

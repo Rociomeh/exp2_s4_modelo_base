@@ -1,0 +1,173 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="44E7A80A-3A22-D273-F9A4-812AA6E4D171" name="POSTULACION">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:33:21 UTC</createdTime>
+<commentInRDBMS><![CDATA[Una postulacion por postulante. Reglas condicionales segun pais de la empresa (ver trigger).]]></commentInRDBMS>
+<generatorID>B292CEA7-6B20-CEA4-8050-72827C99A157</generatorID>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+<engineerTo>
+<item key="5D7C94BA-0EC0-2916-D5B9-AFB7F4EDA90F" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="postulacion id" id="15116D2E-3FE1-8A2E-BE3F-5BE1AEB37CA1">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:33:21 UTC</createdTime>
+<generatorID>45260E19-F205-3F8D-0AF3-3483F8729801</generatorID>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+<engineerTo>
+<item key="5D7C94BA-0EC0-2916-D5B9-AFB7F4EDA90F" value="true"/>
+</engineerTo>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>1D9C3136-6637-A76A-3A15-87370B7B4456</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="folio" id="70D85A7A-CE67-934A-F0F7-9F8CC38CF6FF">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:33:21 UTC</createdTime>
+<generatorID>968D679F-BD64-5B0F-6C5C-B1B5569A96E5</generatorID>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+<engineerTo>
+<item key="5D7C94BA-0EC0-2916-D5B9-AFB7F4EDA90F" value="true"/>
+</engineerTo>
+<referedAttribute>0438CEF6-4609-68FC-080E-A0D4EEED8D68</referedAttribute>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>FD911100-C00D-0EAA-4D7C-BDB3A0D79EC1</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="empresa id" id="F48BF8E3-3426-9E77-1217-8BDBB6E286B5">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:33:21 UTC</createdTime>
+<generatorID>122C1C06-758A-4816-25BE-94E9F1EDAA55</generatorID>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+<engineerTo>
+<item key="5D7C94BA-0EC0-2916-D5B9-AFB7F4EDA90F" value="true"/>
+</engineerTo>
+<referedAttribute>A3E8F56B-18E0-5EA7-08B2-104FE9FD9F34</referedAttribute>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>63616396-B11A-1E28-6EE3-836FEF67C9CF</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fecha postulacion" id="F94F1284-CB11-3FA0-43F3-773A9725F0D9">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:33:21 UTC</createdTime>
+<generatorID>8CD8E54F-4886-8BE3-06EE-770C7E7A38F4</generatorID>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+<engineerTo>
+<item key="5D7C94BA-0EC0-2916-D5B9-AFB7F4EDA90F" value="true"/>
+</engineerTo>
+<use>0</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<domain>6F3813C1-82A6-18D4-6B39-0435BAD4202E</domain>
+<defaultValue>SYSDATE</defaultValue>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="pretension renta clp" id="B8DE9454-CBA9-EB5C-A007-097CBA5A82CD">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:33:21 UTC</createdTime>
+<generatorID>A689F79C-6EFF-037A-7BAD-D28FA584E2FB</generatorID>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+<engineerTo>
+<item key="5D7C94BA-0EC0-2916-D5B9-AFB7F4EDA90F" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>63616396-B11A-1E28-6EE3-836FEF67C9CF</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="idioma" id="53CA7F34-6991-CC7E-6C8D-CA5D45049A87">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:33:21 UTC</createdTime>
+<generatorID>7C10A4CC-FE66-AD8E-1E41-D58D216CC3E9</generatorID>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+<engineerTo>
+<item key="5D7C94BA-0EC0-2916-D5B9-AFB7F4EDA90F" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>726D0E1D-F32C-B248-2DE3-858B0E6C3272</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nivel idioma" id="65E66034-84FF-5582-2099-CB87759C5931">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:33:21 UTC</createdTime>
+<generatorID>C072F9DE-BA04-8809-3566-55D394531F37</generatorID>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+<engineerTo>
+<item key="5D7C94BA-0EC0-2916-D5B9-AFB7F4EDA90F" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>E136478E-0951-4F6C-BC9E-C7295FE4BD1E</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="visa id" id="49E5F332-D646-A36A-F6E3-6709DBEC8A13">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:33:21 UTC</createdTime>
+<generatorID>570336CA-FF8A-4502-8BD6-E51165549FED</generatorID>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+<engineerTo>
+<item key="5D7C94BA-0EC0-2916-D5B9-AFB7F4EDA90F" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>E6DDE95D-B768-A880-0088-DC3E8C8014D2</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fecha visa" id="0393E82E-B4BD-81DE-C0C6-457899258B2E">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:33:21 UTC</createdTime>
+<generatorID>14E6D3D7-A776-55DD-2C88-0144E4C91B72</generatorID>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+<engineerTo>
+<item key="5D7C94BA-0EC0-2916-D5B9-AFB7F4EDA90F" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<domain>6F3813C1-82A6-18D4-6B39-0435BAD4202E</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="350545BE-55EA-6F47-46B8-EF4A37EF3DD3" name="pk postulacion">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:33:21 UTC</createdTime>
+<generatorID>3692E08D-DD50-2B95-3F51-1958544D7468</generatorID>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+<engineerTo>
+<item key="5D7C94BA-0EC0-2916-D5B9-AFB7F4EDA90F" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>15116D2E-3FE1-8A2E-BE3F-5BE1AEB37CA1</attributeRef>
+</usedAttributes>
+</identifier>
+<identifier id="66FDBCDC-BE40-F8D9-719B-A47411478F5E" name="uk postulacion folio">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:33:21 UTC</createdTime>
+<generatorID>B6BBF2DE-BA91-5A62-B018-5A0D937CA874</generatorID>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+<engineerTo>
+<item key="5D7C94BA-0EC0-2916-D5B9-AFB7F4EDA90F" value="true"/>
+</engineerTo>
+<usedAttributes>
+<attributeRef>70D85A7A-CE67-934A-F0F7-9F8CC38CF6FF</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

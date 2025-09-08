@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="fk_empresa_pais" directorySegmentName="seg_0" id="65018EAC-9E62-0FBD-C28E-126CE84BA64D">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:33:21 UTC</createdTime>
+<generatorID>CC98CDBE-0273-70F5-31BB-A619C0A73723</generatorID>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+<engineerTo>
+<item key="5D7C94BA-0EC0-2916-D5B9-AFB7F4EDA90F" value="true"/>
+</engineerTo>
+<sourcePk>88B081AB-54CB-2CF2-310F-49AE7F7A1F76</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>7D6C1967-E33D-A3F2-EFF1-590CE8A0B010</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>33D12AFE-9FF8-D21D-9C6C-DA2C2CAE90DE</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

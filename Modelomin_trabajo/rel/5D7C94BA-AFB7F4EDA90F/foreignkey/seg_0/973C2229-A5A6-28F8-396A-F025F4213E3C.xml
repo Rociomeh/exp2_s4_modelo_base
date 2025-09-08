@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="973C2229-A5A6-28F8-396A-F025F4213E3C" containerWithKeyObject="7DF33EEF-1E97-E728-EBBE-00980C2EBE54" localFKIndex="D7A678FE-7643-B972-A0C4-2580188B83B3" name="fk_postulante_grado">
+<sourceDDLFile>modelo_mintrabajo_ddl.sql</sourceDDLFile>
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:28:47 UTC</createdTime>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+<importedID>30B2BA20-2452-B6F7-8AD8-DEE7DDFCFA30</importedID>
+<referredTableLongName>GRADO_ACADEMICO</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>C2CC7765-1107-1006-21FE-73D24686DB14</referredTableID>
+<keyObject>065E7F83-DE79-4077-AF14-2452797C342D</keyObject>
+<referredKeyID>065E7F83-DE79-4077-AF14-2452797C342D</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>grado_id</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

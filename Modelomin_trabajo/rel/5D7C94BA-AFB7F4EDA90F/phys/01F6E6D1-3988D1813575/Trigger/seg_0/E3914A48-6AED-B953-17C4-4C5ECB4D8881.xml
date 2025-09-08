@@ -1,0 +1,38 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TriggerOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.TriggerOraclev10g" name="trg_postulacion_condicional" directorySegmentName="seg_0" id="E3914A48-6AED-B953-17C4-4C5ECB4D8881">
+<sourceDDLFile>modelo_mintrabajo_ddl.sql</sourceDDLFile>
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:25:57 UTC</createdTime>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+<actions>INSERT, UPDATE</actions>
+<body><![CDATA[DECLARE
+  v_iso CHAR(2);
+BEGIN
+  SELECT p.codigo_iso2
+    INTO v_iso
+    FROM EMPRESA e
+    JOIN PAIS p ON p.pais_id = e.pais_id
+   WHERE e.empresa_id = :NEW.empresa_id;
+
+  IF v_iso = 'CL' THEN
+    -- Empresa en Chile
+    IF :NEW.pretension_renta_clp IS NULL THEN
+      RAISE_APPLICATION_ERROR(-20012, 'Para empresas en Chile, pretension_renta_clp es obligatoria.');
+    END IF;
+    IF :NEW.idioma IS NOT NULL OR :NEW.nivel_idioma IS NOT NULL OR :NEW.visa_id IS NOT NULL OR :NEW.fecha_visa IS NOT NULL THEN
+      RAISE_APPLICATION_ERROR(-20013, 'Para empresas en Chile, los campos de visa/idioma deben ser nulos.');
+    END IF;
+  ELSE
+    -- Empresa en el extranjero
+    IF :NEW.idioma IS NULL OR :NEW.nivel_idioma IS NULL OR :NEW.visa_id IS NULL OR :NEW.fecha_visa IS NULL THEN
+      RAISE_APPLICATION_ERROR(-20014, 'Para empresas extranjeras, idioma, nivel_idioma, visa_id y fecha_visa son obligatorios.');
+    END IF;
+    IF NOT REGEXP_LIKE(:NEW.visa_id, '^[A-Z]{3}[0-9]{10}$') THEN
+      RAISE_APPLICATION_ERROR(-20015, 'visa_id debe cumplir el formato AAA9999999999 (3 letras + 10 numeros).');
+    END IF;
+  END IF;
+END;]]></body>
+<triggerTime>BEFORE</triggerTime>
+<columns>5D2B94BC-4FE3-EE11-92B9-3E091695AC01, A689F79C-6EFF-037A-7BAD-D28FA584E2FB, 7C10A4CC-FE66-AD8E-1E41-D58D216CC3E9, C072F9DE-BA04-8809-3566-55D394531F37, 570336CA-FF8A-4502-8BD6-E51165549FED, 14E6D3D7-A776-55DD-2C88-0144E4C91B72</columns>
+<table>B292CEA7-6B20-CEA4-8050-72827C99A157</table>
+</TriggerOraclev10g>

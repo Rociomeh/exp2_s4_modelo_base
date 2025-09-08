@@ -1,0 +1,13 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="Modelomin_trabajo" id="98D09CC0-DC68-070C-EC42-63E3DB7D17D0" version="3.5">
+<createdBy>rocio</createdBy>
+<createdTime>2025-09-07 23:14:11 UTC</createdTime>
+<ownerDesignName>Modelomin_trabajo</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>98D09CC0-DC68-070C-EC42-63E3DB7D17D0</designId>
+<usedDesignStorageDescriptors>
+<designDescr class="oracle.dbtools.crest.model.design.Design$DesignStorageDesc" id="C39226F0-C2DC-AAD6-7AAE-0DB5AE1DA297">
+<designStoragePath>/modelo_mintrabajo_ddl</designStoragePath>
+</designDescr>
+</usedDesignStorageDescriptors>
+</OSDM_Design>
